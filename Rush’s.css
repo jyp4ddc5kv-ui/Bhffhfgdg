@@ -1,0 +1,354 @@
+/* ======== تصميم متجاوب للشاشات الصغيرة ======== */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    .logo-text {
+        font-size: 2rem;
+    }
+
+    .logo-icon {
+        font-size: 2rem;
+    }
+
+    .sadaqa {
+        font-size: 1rem;
+    }
+
+    nav {
+        top: 110px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-btn {
+        width: 90%;
+        justify-content: center;
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+
+    .content-section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    h2::after {
+        width: 100px;
+    }
+
+    .qari-selector {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .qari-btn {
+        width: 90%;
+        justify-content: center;
+    }
+
+    .surah-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .surah-card {
+        padding: 20px;
+    }
+
+    .surah-card p {
+        font-size: 1.2rem;
+    }
+
+    .play-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .prayer-times {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .prayer-card {
+        padding: 20px 15px;
+    }
+
+    .prayer-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .prayer-card .time {
+        font-size: 2rem;
+    }
+
+    .ramadan-countdown {
+        gap: 15px;
+    }
+
+    .countdown-box {
+        min-width: 120px;
+        padding: 25px 15px;
+    }
+
+    .countdown-box .number {
+        font-size: 2.8rem;
+    }
+
+    .countdown-box .label {
+        font-size: 1.1rem;
+    }
+
+    .ramadan-text {
+        font-size: 1.1rem;
+    }
+
+    .ramadan-dua {
+        font-size: 1.1rem;
+    }
+
+    #counter {
+        font-size: 6rem;
+        margin: 30px 0;
+    }
+
+    .tasbeeh-text {
+        font-size: 1.1rem;
+    }
+
+    .dhikr-text {
+        font-size: 1.3rem;
+    }
+
+    .tasbeeh-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .tasbeeh-btn {
+        width: 100%;
+        max-width: 300px;
+        padding: 18px 30px;
+        font-size: 1.1rem;
+    }
+
+    .audio-btn, .ramadan-audio-btn {
+        width: 90%;
+        justify-content: center;
+    }
+
+    .duas-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .dua-card {
+        padding: 20px;
+    }
+
+    .dua-title {
+        font-size: 1.2rem;
+    }
+
+    .dua-text {
+        font-size: 1rem;
+    }
+
+    .audio-player {
+        min-width: 90%;
+        padding: 15px 25px;
+        flex-direction: column;
+        gap: 15px;
+        border-radius: 25px;
+        bottom: 15px;
+    }
+
+    .player-controls {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .player-info {
+        width: 100%;
+    }
+
+    .current-surah {
+        font-size: 1.1rem;
+    }
+
+    .player-time {
+        font-size: 0.8rem;
+    }
+
+    footer {
+        padding: 20px 15px;
+        margin-top: 40px;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    }
+
+    .developer {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 1.6rem;
+    }
+
+    .logo-icon {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .countdown-box {
+        min-width: 100px;
+        padding: 20px 10px;
+    }
+
+    .countdown-box .number {
+        font-size: 2.5rem;
+    }
+
+    #counter {
+        font-size: 5rem;
+    }
+
+    .tasbeeh-btn {
+        padding: 15px 25px;
+        font-size: 1rem;
+        min-width: 250px;
+    }
+
+    .prayer-card .time {
+        font-size: 1.8rem;
+    }
+
+    .play-btn {
+        padding: 8px 15px;
+        font-size: 0.8rem;
+    }
+}
+
+/* ======== تصميم للأجهزة اللوحية ======== */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        max-width: 95%;
+    }
+
+    .surah-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .duas-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .prayer-times {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .ramadan-countdown {
+        gap: 20px;
+    }
+
+    .countdown-box {
+        min-width: 130px;
+    }
+}
+
+/* ======== تصميم للشاشات الكبيرة ======== */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .container {
+        max-width: 1100px;
+    }
+}
+
+@media (min-width: 1441px) {
+    .container {
+        max-width: 1300px;
+    }
+
+    .surah-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .duas-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ======== تحسينات للطباعة ======== */
+@media print {
+    .nav-btn,
+    .play-btn,
+    .tasbeeh-btn,
+    .audio-btn,
+    .ramadan-audio-btn,
+    .audio-player,
+    .progress-bar {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+        color: black !important;
+    }
+
+    .content-section {
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+    }
+
+    h2 {
+        color: black !important;
+    }
+
+    .logo-text {
+        -webkit-text-fill-color: black !important;
+        background: none !important;
+    }
+
+    .sadaqa, .developer {
+        color: #333 !important;
+    }
+}
+
+/* ======== تحسينات للوصول ======== */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ======== تحسينات للنظام المظلم ======== */
+@media (prefers-color-scheme: dark) {
+    .content-section {
+        background: rgba(10, 20, 40, 0.9) !important;
+    }
+
+    nav {
+        background: rgba(0, 5, 16, 0.8) !important;
+    }
+
+    footer {
+        background: rgba(0, 5, 16, 0.9) !important;
+    }
+}

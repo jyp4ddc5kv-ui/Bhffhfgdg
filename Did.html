@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القرآن الشامل - القرآن الكريم، التسبيح، مواقيت الصلاة، رمضان</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- شريط التقدم -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="logo">
+            <i class="fas fa-star-and-crescent logo-icon floating"></i>
+            <h1 class="logo-text">القرآن الشامل</h1>
+        </div>
+        <p class="sadaqa">🔹 صدقة جارية للمرحومة: <strong>كريمة</strong> رحمها الله</p>
+    </header>
+
+    <!-- التنقل -->
+    <nav>
+        <button class="nav-btn active" onclick="showSection('surah-section')">
+            <i class="fas fa-quran"></i> السور القرآنية
+        </button>
+        <button class="nav-btn" onclick="showSection('prayer-section')">
+            <i class="fas fa-mosque"></i> مواقيت الصلاة
+        </button>
+        <button class="nav-btn" onclick="showSection('ramadan-section')">
+            <i class="fas fa-moon"></i> عد تنازلي لرمضان
+        </button>
+        <button class="nav-btn" onclick="showSection('tasbeeh-section')">
+            <i class="fas fa-pray"></i> التسبيح الإلكتروني
+        </button>
+        <button class="nav-btn" onclick="showSection('duas-section')">
+            <i class="fas fa-hands-praying"></i> الأدعية المأثورة
+        </button>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container">
+        <!-- قسم السور -->
+        <section id="surah-section" class="content-section active">
+            <h2><i class="fas fa-quran"></i> السور القرآنية</h2>
+            
+            <div class="qari-selector">
+                <button class="qari-btn active" data-qari="abdulbasit">
+                    <i class="fas fa-user"></i> عبد الباسط عبد الصمد
+                </button>
+                <button class="qari-btn" data-qari="minshawi">
+                    <i class="fas fa-user"></i> محمد صديق المنشاوي
+                </button>
+            </div>
+            
+            <div class="surah-container" id="surahContainer">
+                <!-- السور تضاف بواسطة JavaScript -->
+            </div>
+        </section>
+
+        <!-- قسم مواقيت الصلاة -->
+        <section id="prayer-section" class="content-section">
+            <h2><i class="fas fa-mosque"></i> مواقيت الصلاة - العراق</h2>
+            <div class="prayer-times">
+                <div class="prayer-card" data-prayer="fajr">
+                    <h3>الفجر</h3>
+                    <div class="time">04:45 ص</div>
+                    <div class="countdown" id="fajrCountdown">--:--:--</div>
+                </div>
+                <div class="prayer-card" data-prayer="dhuhr">
+                    <h3>الظهر</h3>
+                    <div class="time">12:15 م</div>
+                    <div class="countdown" id="dhuhrCountdown">--:--:--</div>
+                </div>
+                <div class="prayer-card" data-prayer="asr">
+                    <h3>العصر</h3>
+                    <div class="time">03:45 م</div>
+                    <div class="countdown" id="asrCountdown">--:--:--</div>
+                </div>
+                <div class="prayer-card" data-prayer="maghrib">
+                    <h3>المغرب</h3>
+                    <div class="time">06:30 م</div>
+                    <div class="countdown" id="maghribCountdown">--:--:--</div>
+                </div>
+                <div class="prayer-card" data-prayer="isha">
+                    <h3>العشاء</h3>
+                    <div class="time">08:00 م</div>
+                    <div class="countdown" id="ishaCountdown">--:--:--</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم رمضان -->
+        <section id="ramadan-section" class="content-section">
+            <h2><i class="fas fa-moon"></i> العد التنازلي لرمضان 1446 هـ</h2>
+            <div class="ramadan-container">
+                <p class="ramadan-text">شهر الرحمة والمغفرة والعتق من النار، تهيأ لاستقباله بالتقوى والطاعات</p>
+                <div class="ramadan-countdown">
+                    <div class="countdown-box">
+                        <div class="number" id="ramadanDays">--</div>
+                        <div class="label">يوم</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="number" id="ramadanHours">--</div>
+                        <div class="label">ساعة</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="number" id="ramadanMinutes">--</div>
+                        <div class="label">دقيقة</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="number" id="ramadanSeconds">--</div>
+                        <div class="label">ثانية</div>
+                    </div>
+                </div>
+                <p class="ramadan-dua">اللهم بلغنا رمضان وأعنا على صيامه وقيامه</p>
+                <button class="ramadan-audio-btn" onclick="playRamadanAudio()">
+                    <i class="fas fa-play-circle"></i> استمع إلى تلاوة رمضانية
+                </button>
+            </div>
+        </section>
+
+        <!-- قسم التسبيح -->
+        <section id="tasbeeh-section" class="content-section">
+            <h2><i class="fas fa-pray"></i> التسبيح الإلكتروني</h2>
+            <div class="tasbeeh-container">
+                <p class="tasbeeh-text">سبحان الله، الحمد لله، الله أكبر، لا إله إلا الله</p>
+                <div id="counter">0</div>
+                <div class="dhikr-text" id="dhikrText">سبحان الله</div>
+                
+                <div class="tasbeeh-buttons">
+                    <button class="tasbeeh-btn increment-btn" onclick="incrementTasbeeh()">
+                        <i class="fas fa-plus-circle"></i> اضغط للتسبيح
+                    </button>
+                    <button class="tasbeeh-btn reset-btn" onclick="resetCounter()">
+                        <i class="fas fa-redo"></i> إعادة ضبط
+                    </button>
+                </div>
+                
+                <button class="audio-btn" onclick="playTasbeehAudio()">
+                    <i class="fas fa-play-circle"></i> استمع إلى أذكار التسبيح
+                </button>
+            </div>
+        </section>
+
+        <!-- قسم الأدعية -->
+        <section id="duas-section" class="content-section">
+            <h2><i class="fas fa-hands-praying"></i> الأدعية المأثورة</h2>
+            <div class="duas-container" id="duasContainer">
+                <!-- الأدعية تضاف بواسطة JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- مشغل الصوت -->
+    <div class="audio-player" id="audioPlayer">
+        <div class="player-controls">
+            <button class="player-btn" id="playPauseBtn">
+                <i class="fas fa-pause"></i>
+            </button>
+            <button class="player-btn" id="stopBtn">
+                <i class="fas fa-stop"></i>
+            </button>
+        </div>
+        <div class="player-info">
+            <div class="current-surah" id="currentSurah">السورة الحالية</div>
+            <div class="player-time" id="playerTime">00:00 / 00:00</div>
+        </div>
+        <button class="player-btn" id="closePlayer">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>© 2024 القرآن الشامل — صدقة جارية للمرحومة <strong>كريمة</strong> رحمها الله</p>
+        <p class="developer">تطوير: <strong>علي علاء</strong> | اللهم تقبل منها صالح الأعمال وتغفر لها وترحمها</p>
+    </footer>
+
+    <!-- ملفات JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/effects.js"></script>
+</body>
+</html>
